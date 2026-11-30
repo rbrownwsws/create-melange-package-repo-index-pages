@@ -1,5 +1,14 @@
 # Changelog
 
+## [1.0.20](https://github.com/rbrownwsws/create-melange-package-repo-index-pages/compare/v1.0.19...v1.0.20) (2026-11-30)
+
+
+### Bug Fixes
+
+* **deps:** update astral-sh/setup-uv action to v10.4.0 ([#60](https://github.com/rbrownwsws/create-melange-package-repo-index-pages/issues/60)) ([2884fac](https://github.com/rbrownwsws/create-melange-package-repo-index-pages/commit/2884facb28445986f9d55af74c62d7373527dfa6))
+* **deps:** update dependency uv to v0.13.10 ([#61](https://github.com/rbrownwsws/create-melange-package-repo-index-pages/issues/61)) ([cf43df9](https://github.com/rbrownwsws/create-melange-package-repo-index-pages/commit/cf43df9204e9a454ea70db1c5b556512ff3255b6))
+* **deps:** update dependency uv to v0.13.9 ([#58](https://github.com/rbrownwsws/create-melange-package-repo-index-pages/issues/58)) ([e71fd7a](https://github.com/rbrownwsws/create-melange-package-repo-index-pages/commit/e71fd7ac08be0ca4efa7a28c2bb207f42cd1ab8d))
+
 ## [1.0.19](https://github.com/rbrownwsws/create-melange-package-repo-index-pages/compare/v1.0.18...v1.0.19) (2026-11-12)
 
 
