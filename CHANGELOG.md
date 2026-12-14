@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.22](https://github.com/rbrownwsws/create-melange-package-repo-index-pages/compare/v1.0.21...v1.0.22) (2026-12-14)
+
+
+### Bug Fixes
+
+* **deps:** update dependency uv to v0.13.15 ([#67](https://github.com/rbrownwsws/create-melange-package-repo-index-pages/issues/67)) ([0218d9e](https://github.com/rbrownwsws/create-melange-package-repo-index-pages/commit/0218d9e289e00b6fba0edf465911996704a165c0))
+
 ## [1.0.21](https://github.com/rbrownwsws/create-melange-package-repo-index-pages/compare/v1.0.20...v1.0.21) (2026-12-11)
 
 
